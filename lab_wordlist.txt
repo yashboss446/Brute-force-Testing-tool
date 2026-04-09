@@ -1,0 +1,6 @@
+# Sample passwords for authorized local lab testing only.
+password
+admin
+123456
+labsecret
+letmein
